@@ -1,0 +1,9 @@
+cohort,quote_scope,articles,speech_spans,speaker_labels,articles_with_speech,patient_or_family_spans,patient_or_family_labels,articles_with_patient_or_family_speech,document_excerpts,uncertain_speech_spans,institutional_speech_spans
+2015 folder,Medical dispute,7,31,12,6,5,3,2,9,0,25
+2015 folder,All story topics,7,49,21,6,5,3,2,10,0,37
+2026 folder,Medical dispute,7,18,11,4,3,3,2,8,1,14
+2026 folder,All story topics,7,20,12,4,3,3,2,14,1,14
+2025 publication,Medical dispute,1,7,4,1,0,0,0,0,0,6
+2025 publication,All story topics,1,7,4,1,0,0,0,0,0,6
+2026 publication,Medical dispute,6,11,7,3,3,3,2,8,1,8
+2026 publication,All story topics,6,13,8,3,3,3,2,14,1,8
