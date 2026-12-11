@@ -1,0 +1,1635 @@
+{
+  "completed_dates": [
+    "2016-06-01",
+    "2016-06-04",
+    "2016-06-07",
+    "2026-06-01",
+    "2026-06-04",
+    "2026-06-07"
+  ],
+  "summary": [
+    {
+      "Date": "2016-06-01",
+      "Articles": 57,
+      "Speaker_entries": 153,
+      "Articles_without_speakers": 23,
+      "CSV_rows": 176
+    },
+    {
+      "Date": "2016-06-04",
+      "Articles": 36,
+      "Speaker_entries": 30,
+      "Articles_without_speakers": 21,
+      "CSV_rows": 51
+    },
+    {
+      "Date": "2016-06-07",
+      "Articles": 72,
+      "Speaker_entries": 119,
+      "Articles_without_speakers": 28,
+      "CSV_rows": 147
+    },
+    {
+      "Date": "2026-06-01",
+      "Articles": 38,
+      "Speaker_entries": 87,
+      "Articles_without_speakers": 14,
+      "CSV_rows": 101
+    },
+    {
+      "Date": "2026-06-04",
+      "Articles": 35,
+      "Speaker_entries": 108,
+      "Articles_without_speakers": 11,
+      "CSV_rows": 119
+    },
+    {
+      "Date": "2026-06-07",
+      "Articles": 24,
+      "Speaker_entries": 55,
+      "Articles_without_speakers": 7,
+      "CSV_rows": 62
+    }
+  ],
+  "checks": [
+    "source quote exact substring",
+    "named speaker in source",
+    "named speaker unique within article",
+    "every article represented",
+    "CSV exact round-trip"
+  ],
+  "manifest": [
+    {
+      "Date": "2016-06-01",
+      "Article": "16060101",
+      "Source_file": "20162026_06/2016-06-01/02803c93ed49559b5d9e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060102",
+      "Source_file": "20162026_06/2016-06-01/068d35ae7c1a7ddebdf3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060103",
+      "Source_file": "20162026_06/2016-06-01/10355ab47130bd766a36.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060104",
+      "Source_file": "20162026_06/2016-06-01/1150167788a9a2b683c5.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060105",
+      "Source_file": "20162026_06/2016-06-01/1609b1c85d4ddb967ea6.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060106",
+      "Source_file": "20162026_06/2016-06-01/18d4c412f2bf0dccc1a3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060107",
+      "Source_file": "20162026_06/2016-06-01/1912a8eeb76579211541.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060108",
+      "Source_file": "20162026_06/2016-06-01/1a4424a23693fa0ba749.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060109",
+      "Source_file": "20162026_06/2016-06-01/1ed2489df9d5665ab304.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060110",
+      "Source_file": "20162026_06/2016-06-01/1f9ad08ba7eb6973c12c.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060111",
+      "Source_file": "20162026_06/2016-06-01/295b9108a678cdaf1353.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060112",
+      "Source_file": "20162026_06/2016-06-01/2a19dddcd65f62145f82.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060113",
+      "Source_file": "20162026_06/2016-06-01/2b3c04fa1298df0d9dc9.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060114",
+      "Source_file": "20162026_06/2016-06-01/2d4838c01dcfe78dd2ef.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060115",
+      "Source_file": "20162026_06/2016-06-01/2e182f4b81b9ab769a02.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060116",
+      "Source_file": "20162026_06/2016-06-01/39114f64554ae541d84b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060117",
+      "Source_file": "20162026_06/2016-06-01/40aed83e461c7c00a753.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060118",
+      "Source_file": "20162026_06/2016-06-01/423eb33fe224f0ca0559.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060119",
+      "Source_file": "20162026_06/2016-06-01/44a3dc54c7214a1e2a0e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060120",
+      "Source_file": "20162026_06/2016-06-01/4ca6bc6f50ba6749d284.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060121",
+      "Source_file": "20162026_06/2016-06-01/51f48b0c45570e34b2c4.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060122",
+      "Source_file": "20162026_06/2016-06-01/52c2def448b7dbf92b97.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060123",
+      "Source_file": "20162026_06/2016-06-01/59556c8e0c8667005b61.txt",
+      "Duplicate_of": "16060103"
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060124",
+      "Source_file": "20162026_06/2016-06-01/59c70e6ea461eaf8f153.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060125",
+      "Source_file": "20162026_06/2016-06-01/5d857a49fe49f32922dc.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060126",
+      "Source_file": "20162026_06/2016-06-01/6242cfb6cb6708b1a2f7.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060127",
+      "Source_file": "20162026_06/2016-06-01/651b361769d38cfca695.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060128",
+      "Source_file": "20162026_06/2016-06-01/6811d318d7384ec7650d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060129",
+      "Source_file": "20162026_06/2016-06-01/6dd99dc180d64c97b447.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060130",
+      "Source_file": "20162026_06/2016-06-01/6efd5c34c8e7e6c61b9f.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060131",
+      "Source_file": "20162026_06/2016-06-01/7fd6f1d14c2ff023b4ed.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060132",
+      "Source_file": "20162026_06/2016-06-01/8dc4f5cd4c514d810b6d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060133",
+      "Source_file": "20162026_06/2016-06-01/8fe4ebeb5fc91ea71c5a.txt",
+      "Duplicate_of": "16060110"
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060134",
+      "Source_file": "20162026_06/2016-06-01/920fbd2a7d674a5983d3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060135",
+      "Source_file": "20162026_06/2016-06-01/9b9d46603cd8bb49fa85.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060136",
+      "Source_file": "20162026_06/2016-06-01/a7d355fca8f38b340a61.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060137",
+      "Source_file": "20162026_06/2016-06-01/a94e56d3bd898d3e3146.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060138",
+      "Source_file": "20162026_06/2016-06-01/aa772f286b0d733851aa.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060139",
+      "Source_file": "20162026_06/2016-06-01/ad868237252fbe8a9d15.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060140",
+      "Source_file": "20162026_06/2016-06-01/adec5cefed1b6a8f6591.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060141",
+      "Source_file": "20162026_06/2016-06-01/b019be717e50e561c8d4.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060142",
+      "Source_file": "20162026_06/2016-06-01/b347f156d0114e088173.txt",
+      "Duplicate_of": "16060112"
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060143",
+      "Source_file": "20162026_06/2016-06-01/b3e147ee290d3054110a.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060144",
+      "Source_file": "20162026_06/2016-06-01/b473de9238138061bb96.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060145",
+      "Source_file": "20162026_06/2016-06-01/b51525979b72f2714433.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060146",
+      "Source_file": "20162026_06/2016-06-01/b6a6c16659b24bc8bd96.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060147",
+      "Source_file": "20162026_06/2016-06-01/bc904a6168457229e7ee.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060148",
+      "Source_file": "20162026_06/2016-06-01/bdff7ce3ecc72aff786c.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060149",
+      "Source_file": "20162026_06/2016-06-01/bed9af1800774cc32703.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060150",
+      "Source_file": "20162026_06/2016-06-01/d45007a929644bde0ad4.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060151",
+      "Source_file": "20162026_06/2016-06-01/daa157e8e44257bb25ac.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060152",
+      "Source_file": "20162026_06/2016-06-01/daf2d6254c42c7686007.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060153",
+      "Source_file": "20162026_06/2016-06-01/e42200467f521ed55726.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060154",
+      "Source_file": "20162026_06/2016-06-01/ea05addd90c61913b781.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060155",
+      "Source_file": "20162026_06/2016-06-01/ee80513a3fb2494a9470.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060156",
+      "Source_file": "20162026_06/2016-06-01/eeeeafb05ea9b15e9e8d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-01",
+      "Article": "16060157",
+      "Source_file": "20162026_06/2016-06-01/f14b67d46084db2f3d3d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060401",
+      "Source_file": "20162026_06/2016-06-04/09fd219bba21286bcb97.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060402",
+      "Source_file": "20162026_06/2016-06-04/18b5ee64be199418d72e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060403",
+      "Source_file": "20162026_06/2016-06-04/269a9aa7165a88a284f0.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060404",
+      "Source_file": "20162026_06/2016-06-04/2a0a6234b1aa5b82b1b2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060405",
+      "Source_file": "20162026_06/2016-06-04/37adb8133cb61c988d72.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060406",
+      "Source_file": "20162026_06/2016-06-04/3ed8bf1d5b0e6e0e7cd2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060407",
+      "Source_file": "20162026_06/2016-06-04/4f052865fb460a7c801b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060408",
+      "Source_file": "20162026_06/2016-06-04/51c8ebfcdb9e3799a377.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060409",
+      "Source_file": "20162026_06/2016-06-04/5af655fdd0523ee5fbb6.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060410",
+      "Source_file": "20162026_06/2016-06-04/606424d1a02b14f90f0c.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060411",
+      "Source_file": "20162026_06/2016-06-04/647bf7ec26872f552dae.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060412",
+      "Source_file": "20162026_06/2016-06-04/69ab48dbe435bd433bba.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060413",
+      "Source_file": "20162026_06/2016-06-04/6eaf5f1ee031fbd7524c.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060414",
+      "Source_file": "20162026_06/2016-06-04/6f21dbaf84cb79684666.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060415",
+      "Source_file": "20162026_06/2016-06-04/765459083fa6fa1b5393.txt",
+      "Duplicate_of": "16060412"
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060416",
+      "Source_file": "20162026_06/2016-06-04/8933457c378ce8f5470d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060417",
+      "Source_file": "20162026_06/2016-06-04/8cc058515d02476293db.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060418",
+      "Source_file": "20162026_06/2016-06-04/8d6819d989fccc2e6eb2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060419",
+      "Source_file": "20162026_06/2016-06-04/a30fa7282d41d9a65be2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060420",
+      "Source_file": "20162026_06/2016-06-04/a8d7623d118d32ce2ac1.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060421",
+      "Source_file": "20162026_06/2016-06-04/ab2f5904ea552733bc52.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060422",
+      "Source_file": "20162026_06/2016-06-04/adc3b9f036a7da5f1cc0.txt",
+      "Duplicate_of": "16060417"
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060423",
+      "Source_file": "20162026_06/2016-06-04/aed232151b6d89873754.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060424",
+      "Source_file": "20162026_06/2016-06-04/affa7b358e553c853ab7.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060425",
+      "Source_file": "20162026_06/2016-06-04/b18371e0077527c05595.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060426",
+      "Source_file": "20162026_06/2016-06-04/b3a12d5e9d69a7c08c66.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060427",
+      "Source_file": "20162026_06/2016-06-04/b488a18b5f7a7ab4a7e3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060428",
+      "Source_file": "20162026_06/2016-06-04/bc54264bd9221abfff35.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060429",
+      "Source_file": "20162026_06/2016-06-04/bd5e4a4d7a65f11dfae8.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060430",
+      "Source_file": "20162026_06/2016-06-04/bda6b639160c570d0509.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060431",
+      "Source_file": "20162026_06/2016-06-04/d3f699382fe1d57e4397.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060432",
+      "Source_file": "20162026_06/2016-06-04/d680caa7451e5eb56f98.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060433",
+      "Source_file": "20162026_06/2016-06-04/dd8a678ad2836478d125.txt",
+      "Duplicate_of": "16060408"
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060434",
+      "Source_file": "20162026_06/2016-06-04/e278079caa5e79691cd5.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060435",
+      "Source_file": "20162026_06/2016-06-04/f46126a89e7ee1661070.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-04",
+      "Article": "16060436",
+      "Source_file": "20162026_06/2016-06-04/ff541ba6844990071ed5.txt",
+      "Duplicate_of": "16060418"
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060701",
+      "Source_file": "20162026_06/2016-06-07/001ee2f3bd6591ec4617.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060702",
+      "Source_file": "20162026_06/2016-06-07/04b5f5a8f8c1e7f0fb59.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060703",
+      "Source_file": "20162026_06/2016-06-07/04eab2e8d583e397beef.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060704",
+      "Source_file": "20162026_06/2016-06-07/0dae989d9b53303ba8a1.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060705",
+      "Source_file": "20162026_06/2016-06-07/0f08ed378bdec6c36a62.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060706",
+      "Source_file": "20162026_06/2016-06-07/110587a038de701269e3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060707",
+      "Source_file": "20162026_06/2016-06-07/11bae05c35c585b29475.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060708",
+      "Source_file": "20162026_06/2016-06-07/13b7e9ebbaab6457868d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060709",
+      "Source_file": "20162026_06/2016-06-07/1be5e2da2b9fdd715c21.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060710",
+      "Source_file": "20162026_06/2016-06-07/1e0ac0b2c28cb3f05df8.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060711",
+      "Source_file": "20162026_06/2016-06-07/2200e597cb319621dff4.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060712",
+      "Source_file": "20162026_06/2016-06-07/24e127d985eba9b1a17b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060713",
+      "Source_file": "20162026_06/2016-06-07/26135179e583e52f28a0.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060714",
+      "Source_file": "20162026_06/2016-06-07/298891bbaeaa6ff20465.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060715",
+      "Source_file": "20162026_06/2016-06-07/2b14e510a95bc14d019d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060716",
+      "Source_file": "20162026_06/2016-06-07/2edc2f2f479324237970.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060717",
+      "Source_file": "20162026_06/2016-06-07/3275e6153fe4b8e1282d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060718",
+      "Source_file": "20162026_06/2016-06-07/32a366cd8ff72c9c8746.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060719",
+      "Source_file": "20162026_06/2016-06-07/3442b61144ec6dd07415.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060720",
+      "Source_file": "20162026_06/2016-06-07/379de8a9afda14b76fec.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060721",
+      "Source_file": "20162026_06/2016-06-07/39e2122107d9f6594869.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060722",
+      "Source_file": "20162026_06/2016-06-07/3a588d795b5a75cbb19e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060723",
+      "Source_file": "20162026_06/2016-06-07/3b4711127539810f7464.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060724",
+      "Source_file": "20162026_06/2016-06-07/3db7cc58a97f6e8ee9f8.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060725",
+      "Source_file": "20162026_06/2016-06-07/3f661c1beb59c86fce64.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060726",
+      "Source_file": "20162026_06/2016-06-07/40c275ef71c616f680a9.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060727",
+      "Source_file": "20162026_06/2016-06-07/4156812d8738797e56a2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060728",
+      "Source_file": "20162026_06/2016-06-07/419696646c7de80d7afe.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060729",
+      "Source_file": "20162026_06/2016-06-07/45e9b290e131a9378297.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060730",
+      "Source_file": "20162026_06/2016-06-07/467c14d601c458e2690d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060731",
+      "Source_file": "20162026_06/2016-06-07/49f642e76ab3324c8c9e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060732",
+      "Source_file": "20162026_06/2016-06-07/4ea4b00942e9661944e8.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060733",
+      "Source_file": "20162026_06/2016-06-07/4f45f2d1fc8d41b9b4ed.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060734",
+      "Source_file": "20162026_06/2016-06-07/6c71de223132fbc1639d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060735",
+      "Source_file": "20162026_06/2016-06-07/707bcd47d87aeb767554.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060736",
+      "Source_file": "20162026_06/2016-06-07/70cc0334abd10bdd8fa2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060737",
+      "Source_file": "20162026_06/2016-06-07/7106e7174dc0a36ed223.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060738",
+      "Source_file": "20162026_06/2016-06-07/716ceb5112e571107ced.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060739",
+      "Source_file": "20162026_06/2016-06-07/71c25f69464882237ed5.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060740",
+      "Source_file": "20162026_06/2016-06-07/74983d1c1a321389774b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060741",
+      "Source_file": "20162026_06/2016-06-07/7a25d31d44a8437802c5.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060742",
+      "Source_file": "20162026_06/2016-06-07/7c9066a6f1dac0182917.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060743",
+      "Source_file": "20162026_06/2016-06-07/8236588790a86f0bbabb.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060744",
+      "Source_file": "20162026_06/2016-06-07/82684c4c76e4f31f121f.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060745",
+      "Source_file": "20162026_06/2016-06-07/89fe487894d074fb8d0b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060746",
+      "Source_file": "20162026_06/2016-06-07/8c83ddffa2f02063aa66.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060747",
+      "Source_file": "20162026_06/2016-06-07/9824d369945519738f72.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060748",
+      "Source_file": "20162026_06/2016-06-07/9d73548b4bf9adf5ad8f.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060749",
+      "Source_file": "20162026_06/2016-06-07/a9c874c024f45770dde0.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060750",
+      "Source_file": "20162026_06/2016-06-07/aa1faf7e2c3aa7c11fb6.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060751",
+      "Source_file": "20162026_06/2016-06-07/bec4650a7ee4e3aba5e3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060752",
+      "Source_file": "20162026_06/2016-06-07/c1c84dc3f0b1a81d28d0.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060753",
+      "Source_file": "20162026_06/2016-06-07/c9e57f6a559d5a2eccd4.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060754",
+      "Source_file": "20162026_06/2016-06-07/cf8d3e3038c30402e3b9.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060755",
+      "Source_file": "20162026_06/2016-06-07/d3089a700c6737c0661a.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060756",
+      "Source_file": "20162026_06/2016-06-07/d5a68389e267c7ab9982.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060757",
+      "Source_file": "20162026_06/2016-06-07/d616d291af3f3c6be4c8.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060758",
+      "Source_file": "20162026_06/2016-06-07/d88b88fd358a277adcce.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060759",
+      "Source_file": "20162026_06/2016-06-07/d8cde5305bc178f17450.txt",
+      "Duplicate_of": "16060736"
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060760",
+      "Source_file": "20162026_06/2016-06-07/dd18a11f301ccb693155.txt",
+      "Duplicate_of": "16060749"
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060761",
+      "Source_file": "20162026_06/2016-06-07/e0abd20ba4683c64174b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060762",
+      "Source_file": "20162026_06/2016-06-07/e2c35eccb308a6841bd4.txt",
+      "Duplicate_of": "16060731"
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060763",
+      "Source_file": "20162026_06/2016-06-07/e6993b71a443704f57e2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060764",
+      "Source_file": "20162026_06/2016-06-07/eb74f54bafd856c8bb8e.txt",
+      "Duplicate_of": "16060735"
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060765",
+      "Source_file": "20162026_06/2016-06-07/ebe696d4a966a80723c1.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060766",
+      "Source_file": "20162026_06/2016-06-07/ec80b698c3642b8f160e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060767",
+      "Source_file": "20162026_06/2016-06-07/f12c96b3be7946a25bb0.txt",
+      "Duplicate_of": "16060729"
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060768",
+      "Source_file": "20162026_06/2016-06-07/f31eb03f507371777f75.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060769",
+      "Source_file": "20162026_06/2016-06-07/f48268b56bf6ebc7561b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060770",
+      "Source_file": "20162026_06/2016-06-07/f50d1d370fcf58b1ace6.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060771",
+      "Source_file": "20162026_06/2016-06-07/fdf025d421a2fd9f15f2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2016-06-07",
+      "Article": "16060772",
+      "Source_file": "20162026_06/2016-06-07/fe37ef6e41b15ad69139.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060101",
+      "Source_file": "20162026_06/2026-06-01/077c2f7f76ddcf2cf20c.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060102",
+      "Source_file": "20162026_06/2026-06-01/0a354c01473f4c632f38.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060103",
+      "Source_file": "20162026_06/2026-06-01/189f8bab8500733a64b0.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060104",
+      "Source_file": "20162026_06/2026-06-01/1c76170ad09ce4da512e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060105",
+      "Source_file": "20162026_06/2026-06-01/22732a424a940a278485.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060106",
+      "Source_file": "20162026_06/2026-06-01/4149a8eeaee029ea764a.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060107",
+      "Source_file": "20162026_06/2026-06-01/48c9f13194e214351f17.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060108",
+      "Source_file": "20162026_06/2026-06-01/5bb3e6d14e60596f949d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060109",
+      "Source_file": "20162026_06/2026-06-01/618f750f38a900606b0e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060110",
+      "Source_file": "20162026_06/2026-06-01/7269f438c61225f58ce7.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060111",
+      "Source_file": "20162026_06/2026-06-01/7982f85c11fe762c1b50.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060112",
+      "Source_file": "20162026_06/2026-06-01/85ba6b30b47e30283ba0.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060113",
+      "Source_file": "20162026_06/2026-06-01/8759ebb954ecb5724bf7.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060114",
+      "Source_file": "20162026_06/2026-06-01/88ac0e9a2ca1842cbfd8.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060115",
+      "Source_file": "20162026_06/2026-06-01/8a82e605a15cd2b9425f.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060116",
+      "Source_file": "20162026_06/2026-06-01/8a94876c624637469a62.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060117",
+      "Source_file": "20162026_06/2026-06-01/8c1ebebea8dd0c265664.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060118",
+      "Source_file": "20162026_06/2026-06-01/8ed4d88c65f12707e07e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060119",
+      "Source_file": "20162026_06/2026-06-01/8fa9a90d93491a6a31e6.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060120",
+      "Source_file": "20162026_06/2026-06-01/9455bdba38d6f0fbae15.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060121",
+      "Source_file": "20162026_06/2026-06-01/9b71ab6b77b9103cedd2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060122",
+      "Source_file": "20162026_06/2026-06-01/a09ea7802da8ea3776fe.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060123",
+      "Source_file": "20162026_06/2026-06-01/a18b552a11ce81fa577a.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060124",
+      "Source_file": "20162026_06/2026-06-01/a345cefb1b09cf4979a3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060125",
+      "Source_file": "20162026_06/2026-06-01/a84c44948a9075421b55.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060126",
+      "Source_file": "20162026_06/2026-06-01/ab1238760780e3b4f21a.txt",
+      "Duplicate_of": "26060102"
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060127",
+      "Source_file": "20162026_06/2026-06-01/b12450bf8e70c09d679b.txt",
+      "Duplicate_of": "26060125"
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060128",
+      "Source_file": "20162026_06/2026-06-01/b211137a7f8b030adc5b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060129",
+      "Source_file": "20162026_06/2026-06-01/b588d717a001dc28678c.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060130",
+      "Source_file": "20162026_06/2026-06-01/bcd9a045c62c6155cba0.txt",
+      "Duplicate_of": "26060128"
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060131",
+      "Source_file": "20162026_06/2026-06-01/bf0ea06191cdc15a6419.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060132",
+      "Source_file": "20162026_06/2026-06-01/c077e3da84fbed9be7c8.txt",
+      "Duplicate_of": "26060106"
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060133",
+      "Source_file": "20162026_06/2026-06-01/c30d1b6706a672f1a991.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060134",
+      "Source_file": "20162026_06/2026-06-01/c3323fd9c31fa46e8058.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060135",
+      "Source_file": "20162026_06/2026-06-01/d45a92d56fd895879970.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060136",
+      "Source_file": "20162026_06/2026-06-01/ec06997528dbdcf02e9b.txt",
+      "Duplicate_of": "26060133"
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060137",
+      "Source_file": "20162026_06/2026-06-01/fc431d5ab31ac8446f70.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-01",
+      "Article": "26060138",
+      "Source_file": "20162026_06/2026-06-01/fcca74811dc579e57d11.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060401",
+      "Source_file": "20162026_06/2026-06-04/0683d29d8c0c9afe1d61.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060402",
+      "Source_file": "20162026_06/2026-06-04/0852f632b7b77463cdc2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060403",
+      "Source_file": "20162026_06/2026-06-04/15d08fe2805dedf14cec.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060404",
+      "Source_file": "20162026_06/2026-06-04/1e527740460f92e8428e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060405",
+      "Source_file": "20162026_06/2026-06-04/20c25cafdeee4c35a7a3.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060406",
+      "Source_file": "20162026_06/2026-06-04/22300dfc0a7e66529e1a.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060407",
+      "Source_file": "20162026_06/2026-06-04/22fe4b737b491253a3af.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060408",
+      "Source_file": "20162026_06/2026-06-04/30852a995f66fd507c77.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060409",
+      "Source_file": "20162026_06/2026-06-04/3bdacf184a79e619c341.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060410",
+      "Source_file": "20162026_06/2026-06-04/3c72ab12305e486bef3f.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060411",
+      "Source_file": "20162026_06/2026-06-04/3e47b165e2229d0dc6c6.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060412",
+      "Source_file": "20162026_06/2026-06-04/4a74cdc40f39752eeaf6.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060413",
+      "Source_file": "20162026_06/2026-06-04/530f6ee9c4b62edacbff.txt",
+      "Duplicate_of": "26060402"
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060414",
+      "Source_file": "20162026_06/2026-06-04/5533bb38fe51f6d6a5b2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060415",
+      "Source_file": "20162026_06/2026-06-04/611b50d379700ff40910.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060416",
+      "Source_file": "20162026_06/2026-06-04/65f1ca1b75514434dc90.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060417",
+      "Source_file": "20162026_06/2026-06-04/696e29b336da7238cbc9.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060418",
+      "Source_file": "20162026_06/2026-06-04/6dd30a4269c148e27450.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060419",
+      "Source_file": "20162026_06/2026-06-04/7b9a196d8d224a94b5ab.txt",
+      "Duplicate_of": "26060409"
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060420",
+      "Source_file": "20162026_06/2026-06-04/7f0da83d4d0b547eff3a.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060421",
+      "Source_file": "20162026_06/2026-06-04/815879bbd895c30536ee.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060422",
+      "Source_file": "20162026_06/2026-06-04/86859e6cc5427ca9827b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060423",
+      "Source_file": "20162026_06/2026-06-04/93f7b8bd723d659c0c2f.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060424",
+      "Source_file": "20162026_06/2026-06-04/94020eab5bf908853ba8.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060425",
+      "Source_file": "20162026_06/2026-06-04/98801e936f23884264f2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060426",
+      "Source_file": "20162026_06/2026-06-04/9eecf2fe3b82c071e1f8.txt",
+      "Duplicate_of": "26060401"
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060427",
+      "Source_file": "20162026_06/2026-06-04/a5b7ddfb2909e392d864.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060428",
+      "Source_file": "20162026_06/2026-06-04/b1a3d1db318bc300c8c0.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060429",
+      "Source_file": "20162026_06/2026-06-04/b6d62f8f1d8fc16c9e12.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060430",
+      "Source_file": "20162026_06/2026-06-04/ba498d9ad0b97d006e78.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060431",
+      "Source_file": "20162026_06/2026-06-04/bb2b7501280a419ded31.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060432",
+      "Source_file": "20162026_06/2026-06-04/bf721f786f12c5f80d63.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060433",
+      "Source_file": "20162026_06/2026-06-04/c32caeed6a5125cff94e.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060434",
+      "Source_file": "20162026_06/2026-06-04/d264f79708b42f8accf7.txt",
+      "Duplicate_of": "26060410"
+    },
+    {
+      "Date": "2026-06-04",
+      "Article": "26060435",
+      "Source_file": "20162026_06/2026-06-04/daa3eb321bc5774ad755.txt",
+      "Duplicate_of": "26060429"
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060701",
+      "Source_file": "20162026_06/2026-06-07/0450f32a11e1245f7278.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060702",
+      "Source_file": "20162026_06/2026-06-07/1003f62d6a1789608e74.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060703",
+      "Source_file": "20162026_06/2026-06-07/11b923a866d94a0e43cf.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060704",
+      "Source_file": "20162026_06/2026-06-07/186005104a31b8fc2154.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060705",
+      "Source_file": "20162026_06/2026-06-07/23a73246b3f0ffa344d1.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060706",
+      "Source_file": "20162026_06/2026-06-07/28bd82f68ca8707f03de.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060707",
+      "Source_file": "20162026_06/2026-06-07/45c977811fb353db9b56.txt",
+      "Duplicate_of": "26060704"
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060708",
+      "Source_file": "20162026_06/2026-06-07/53401a7d39a271a10395.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060709",
+      "Source_file": "20162026_06/2026-06-07/576c7bee916c392b5f50.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060710",
+      "Source_file": "20162026_06/2026-06-07/5c09084354c61ac59ab2.txt",
+      "Duplicate_of": "26060702"
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060711",
+      "Source_file": "20162026_06/2026-06-07/67208d0c82dd0b2f1089.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060712",
+      "Source_file": "20162026_06/2026-06-07/7552cf7eed6e32d32fa2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060713",
+      "Source_file": "20162026_06/2026-06-07/7b70c77cdf19b7ad68f4.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060714",
+      "Source_file": "20162026_06/2026-06-07/96f4600cf7ac9fe7e95d.txt",
+      "Duplicate_of": "26060709"
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060715",
+      "Source_file": "20162026_06/2026-06-07/a0414ec6d59623465b89.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060716",
+      "Source_file": "20162026_06/2026-06-07/b8a1854825bd48504a3b.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060717",
+      "Source_file": "20162026_06/2026-06-07/bc20dd123ba0cf58a2d2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060718",
+      "Source_file": "20162026_06/2026-06-07/d8cf9b82771173e9f192.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060719",
+      "Source_file": "20162026_06/2026-06-07/dda2fb07b2c7ca691af5.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060720",
+      "Source_file": "20162026_06/2026-06-07/e13d86835e66d2bbfc06.txt",
+      "Duplicate_of": "26060708"
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060721",
+      "Source_file": "20162026_06/2026-06-07/ed7a3277e91e2db1b3a2.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060722",
+      "Source_file": "20162026_06/2026-06-07/ed7e1fdb5d7571443892.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060723",
+      "Source_file": "20162026_06/2026-06-07/f069e9e327e27121ab1d.txt",
+      "Duplicate_of": null
+    },
+    {
+      "Date": "2026-06-07",
+      "Article": "26060724",
+      "Source_file": "20162026_06/2026-06-07/f90209d2f2d43c136942.txt",
+      "Duplicate_of": "26060713"
+    }
+  ]
+}
